@@ -1,7 +1,7 @@
 ## The Corvette
 _Corvettes are the first military ship class available for empires. They are fast, nimble and cheap._
 
-## Basic Stats:
+## Basic Stats
 * Unlock Tech: **Available at Game Start**
 * Sections: **1**
 * Base Alloy Cost: **30**
