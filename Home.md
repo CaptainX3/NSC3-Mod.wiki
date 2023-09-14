@@ -5,7 +5,7 @@ In order to prevent this guide from becoming outdated or obsolete, none of the e
 
 ## Ship Classes
 * [Corvette](https://github.com/CaptainX3/NSC2-Mod/wiki/Corvette)
-* Frigate
+* [Frigate](https://github.com/CaptainX3/NSC2-Mod/wiki/Frigate)
 * Destroyer
 * Cruiser
 * Battlecruiser
