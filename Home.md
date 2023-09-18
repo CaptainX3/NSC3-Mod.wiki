@@ -1,6 +1,8 @@
-## UNDER CONSTRUCTION
+## CURRENTLY UNDER CONSTRUCTION
 
 **This guide is currently under construction and is not complete. Most of the features of NSC3 are explained in the game, and this guide will continue to be worked on as the developers have time. Thank you for your understanding.**
+
+## Welcome
 
 Welcome to the NSC3 Official Wiki! This guide will explain most of the features of the mod and how they're used. Some features that are obvious (such as the new reactor levels) won't be explained here, since their use in the game should be clear.
 
