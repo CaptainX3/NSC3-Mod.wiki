@@ -1,3 +1,7 @@
+## UNDER CONSTRUCTION
+
+**This guide is currently under construction and is not complete. Most of the features of NSC3 are explained in the game, and this guide will continue to be worked on as the developers have time. Thank you for your understanding.**
+
 Welcome to the NSC3 Official Wiki! This guide will explain most of the features of the mod and how they're used. Some features that are obvious (such as the new reactor levels) won't be explained here, since their use in the game should be clear.
 
 In order to prevent this guide from becoming outdated or obsolete, none of the entries will include in-game stats that may change as we balance the mod (such as hitpoints for ships or modifiers for components). Instead, all entries will just explain what the feature is and what it does.
