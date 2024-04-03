@@ -1,5 +1,3 @@
-# **HOW TO MANUALLY INSTALL NSC3**
-
 Here are the instructions on how to manually install NSC3 from the zip file provided below. DO NOT DO THIS if you are subscribed to the mod on the Steam Workshop - this download is only for those who cannot use the Steam workshop or don't want to.
 
 Before you begin, please take note of the following things:
